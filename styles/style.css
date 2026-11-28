@@ -1,0 +1,56 @@
+/* DEVELOPER: Yash Valand, IS117-003, Fall 2026 */
+:root {
+  --green: #1b6b3a;
+  --green-dark: #12331f;
+  --accent: #f2b134;
+  --light: #f4f8f3;
+}
+body { background: #ffffff; color: #1f2a24; font-size: 1.05rem; line-height: 1.65; }
+a { color: var(--green); }
+h1, h2, h3 { color: var(--green-dark); font-weight: 700; }
+
+/* Navigation */
+.site-nav { background: var(--green-dark); }
+.brand-text { font-size: 1.05rem; font-weight: 700; }
+.site-nav .nav-link { font-size: 1.05rem; padding: 0.6rem 0.9rem; }
+.site-nav .nav-link.active { color: var(--accent); }
+.dropdown-item.active, .dropdown-item:active { background: var(--green); }
+
+/* Buttons */
+.btn-accent { background: var(--accent); border-color: var(--accent); color: #1a1a1a; font-weight: 600; }
+.btn-accent:hover { background: #ffc652; border-color: #ffc652; color: #1a1a1a; }
+.btn-green { background: var(--green); border-color: var(--green); color: #fff; font-weight: 600; }
+.btn-green:hover { background: var(--green-dark); border-color: var(--green-dark); color: #fff; }
+
+/* Homepage hero + cards */
+.carousel-item img { height: 440px; object-fit: cover; }
+.hero-caption { background: rgba(18, 51, 31, 0.78); border-radius: 0.75rem; padding: 1.25rem 1.5rem; bottom: 3.25rem; left: 12%; right: 12%; }
+.hero-caption h2 { color: #fff; }
+.intro p { max-width: 760px; }
+.home-card { border: 0; border-radius: 0.9rem; overflow: hidden; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12); transition: transform 0.2s; }
+.home-card:hover { transform: translateY(-4px); }
+
+/* Interior pages */
+.title-bar { background: var(--green); }
+.title-bar h1 { color: #fff; }
+.side-card { border-radius: 0.75rem; overflow: hidden; }
+.side-card .card-header { background: var(--green-dark); color: #fff; font-weight: 600; }
+.signup-card { background: var(--light); border: 2px solid var(--green); }
+.site-table thead { background: var(--green-dark); color: #fff; }
+.site-table thead th { background: var(--green-dark); color: #fff; }
+.form-box { background: var(--light); border-radius: 0.75rem; padding: 1.5rem; }
+
+/* Footer */
+.site-footer { background: var(--green-dark); color: #fff; }
+.site-footer a { color: var(--accent); }
+
+/* Small screens: images and fonts scale */
+@media (max-width: 767.98px) {
+  .carousel-item img { height: 280px; }
+  .hero-caption { left: 6%; right: 6%; bottom: 2.6rem; padding: 0.75rem 1rem; }
+  .hero-caption h2 { font-size: 1.35rem; }
+  .hero-caption .btn { font-size: 1rem; padding: 0.4rem 1rem; }
+  body { font-size: 1rem; }
+  .brand-text { font-size: 0.85rem; }
+  .navbar-brand { margin-right: 0.5rem; }
+}
